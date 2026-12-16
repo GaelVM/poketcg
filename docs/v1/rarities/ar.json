@@ -6657,6 +6657,28 @@
     "releaseDate": "2026-10-29"
   },
   {
+    "id": "C2-090",
+    "set": "C2",
+    "number": 90,
+    "name": "Fennekin",
+    "rarity": "AR",
+    "element": "fire",
+    "type": "pokemon",
+    "stage": "basic",
+    "health": 60,
+    "retreatCost": 1,
+    "weakness": "water",
+    "goodWith": [],
+    "packs": [
+      "Legend of the Silver Ocean"
+    ],
+    "ex": false,
+    "image": "cPK_20_023060_00_FOKKO_AR.webp",
+    "imagePath": "cards/C2/90.webp",
+    "setName": "La Leyenda del Mar Plateado",
+    "releaseDate": "2026-12-16"
+  },
+  {
     "id": "PROMO-A-009",
     "set": "PROMO-A",
     "number": 9,
@@ -7583,6 +7605,72 @@
     "ex": false,
     "image": "cPK_90_013980_00_DELIBIRD_AR.webp",
     "imagePath": "cards/PROMO-C/12.webp",
+    "setName": "Promo-C",
+    "releaseDate": "2026-10-29"
+  },
+  {
+    "id": "PROMO-C-025",
+    "set": "PROMO-C",
+    "number": 25,
+    "name": "Mareep",
+    "rarity": "AR",
+    "element": "lightning",
+    "type": "pokemon",
+    "stage": "basic",
+    "health": 70,
+    "retreatCost": 1,
+    "weakness": "fighting",
+    "goodWith": [],
+    "packs": [
+      "C Series Vol. 1"
+    ],
+    "ex": false,
+    "image": "cPK_90_011640_01_MERRIEP_AR.webp",
+    "imagePath": "cards/PROMO-C/25.webp",
+    "setName": "Promo-C",
+    "releaseDate": "2026-10-29"
+  },
+  {
+    "id": "PROMO-C-026",
+    "set": "PROMO-C",
+    "number": 26,
+    "name": "Flaaffy",
+    "rarity": "AR",
+    "element": "lightning",
+    "type": "pokemon",
+    "stage": 1,
+    "health": 90,
+    "retreatCost": 1,
+    "weakness": "fighting",
+    "goodWith": [],
+    "packs": [
+      "C Series Vol. 1"
+    ],
+    "ex": false,
+    "image": "cPK_90_011650_00_MOKOKO_AR.webp",
+    "imagePath": "cards/PROMO-C/26.webp",
+    "setName": "Promo-C",
+    "releaseDate": "2026-10-29"
+  },
+  {
+    "id": "PROMO-C-027",
+    "set": "PROMO-C",
+    "number": 27,
+    "name": "Ampharos",
+    "rarity": "AR",
+    "element": "lightning",
+    "type": "pokemon",
+    "stage": 2,
+    "health": 140,
+    "retreatCost": 1,
+    "weakness": "fighting",
+    "goodWith": [],
+    "packs": [
+      "C Series Vol. 1"
+    ],
+    "ex": false,
+    "image": "cPK_90_011660_00_DENRYU_AR.webp",
+    "imagePath": "cards/PROMO-C/27.webp",
     "setName": "Promo-C",
     "releaseDate": "2026-10-29"
   },

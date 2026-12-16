@@ -12497,6 +12497,28 @@
     "releaseDate": "2026-10-29"
   },
   {
+    "id": "C2-128",
+    "set": "C2",
+    "number": 128,
+    "name": "Wailord ex",
+    "rarity": "SSR",
+    "element": "water",
+    "type": "pokemon",
+    "stage": 1,
+    "health": 250,
+    "retreatCost": 4,
+    "weakness": "lightning",
+    "goodWith": [],
+    "packs": [
+      "Legend of the Silver Ocean"
+    ],
+    "ex": false,
+    "image": "cPK_20_019980_02_WHALOHex_SSR.webp",
+    "imagePath": "cards/C2/128.webp",
+    "setName": "La Leyenda del Mar Plateado",
+    "releaseDate": "2026-12-16"
+  },
+  {
     "id": "PROMO-A-014",
     "set": "PROMO-A",
     "number": 14,

@@ -11668,6 +11668,28 @@
     "releaseDate": "2026-10-29"
   },
   {
+    "id": "C2-127",
+    "set": "C2",
+    "number": 127,
+    "name": "Alolan Exeggutor ex",
+    "rarity": "SSR",
+    "element": "grass",
+    "type": "pokemon",
+    "stage": 1,
+    "health": 180,
+    "retreatCost": 4,
+    "weakness": "fire",
+    "goodWith": [],
+    "packs": [
+      "Legend of the Silver Ocean"
+    ],
+    "ex": false,
+    "image": "cPK_20_021820_02_ALOLANASSYex_SSR.webp",
+    "imagePath": "cards/C2/127.webp",
+    "setName": "La Leyenda del Mar Plateado",
+    "releaseDate": "2026-12-16"
+  },
+  {
     "id": "PROMO-A-013",
     "set": "PROMO-A",
     "number": 13,

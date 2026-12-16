@@ -38826,6 +38826,51 @@
     "ex": false
   },
   {
+    "id": "C2-012",
+    "name": "Fennekin",
+    "set": "C2",
+    "number": 12,
+    "rarity": "C",
+    "element": "fire",
+    "ex": false
+  },
+  {
+    "id": "C2-090",
+    "name": "Fennekin",
+    "set": "C2",
+    "number": 90,
+    "rarity": "AR",
+    "element": "fire",
+    "ex": false
+  },
+  {
+    "id": "C2-127",
+    "name": "Alolan Exeggutor ex",
+    "set": "C2",
+    "number": 127,
+    "rarity": "SSR",
+    "element": "grass",
+    "ex": false
+  },
+  {
+    "id": "C2-128",
+    "name": "Wailord ex",
+    "set": "C2",
+    "number": 128,
+    "rarity": "SSR",
+    "element": "water",
+    "ex": false
+  },
+  {
+    "id": "C2-129",
+    "name": "Rotom ex",
+    "set": "C2",
+    "number": 129,
+    "rarity": "SSR",
+    "element": "lightning",
+    "ex": false
+  },
+  {
     "id": "PROMO-A-001",
     "name": "Potion",
     "set": "PROMO-A",
@@ -40920,6 +40965,42 @@
     "number": 13,
     "rarity": "RR",
     "element": "dragon",
+    "ex": false
+  },
+  {
+    "id": "PROMO-C-020",
+    "name": "Fennekin",
+    "set": "PROMO-C",
+    "number": 20,
+    "rarity": "C",
+    "element": "fire",
+    "ex": false
+  },
+  {
+    "id": "PROMO-C-025",
+    "name": "Mareep",
+    "set": "PROMO-C",
+    "number": 25,
+    "rarity": "AR",
+    "element": "lightning",
+    "ex": false
+  },
+  {
+    "id": "PROMO-C-026",
+    "name": "Flaaffy",
+    "set": "PROMO-C",
+    "number": 26,
+    "rarity": "AR",
+    "element": "lightning",
+    "ex": false
+  },
+  {
+    "id": "PROMO-C-027",
+    "name": "Ampharos",
+    "set": "PROMO-C",
+    "number": 27,
+    "rarity": "AR",
+    "element": "lightning",
     "ex": false
   },
   {
